@@ -1,0 +1,1 @@
+Tetris Duel: two-board competitive Tetris with a trash-talking procedural parrot commentator, playable on one keyboard, against a dumb bot, or across two browser tabs via BroadcastChannel (zero backend).

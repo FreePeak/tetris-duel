@@ -1,0 +1,38 @@
+html, body { margin: 0; padding: 0; background: #07070f; height: 100%; overflow: hidden; }
+#game { width: 100vw; height: 100vh; }
+canvas { display: block; }
+
+/* Touch action buttons (mobile portrait). Hidden on desktop widths. */
+#touch-ui {
+  position: fixed;
+  right: 10px; bottom: 12px;
+  width: 232px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+  z-index: 10;
+  pointer-events: none; /* only the buttons themselves capture input */
+}
+.tbtn {
+  flex-shrink: 0;
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  background: rgba(80, 105, 224, 0.35);
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  font-family: monospace;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: none;
+  pointer-events: auto;
+}
+.tbtn:active { background: rgba(180, 93, 224, 0.55); }
+@media (min-width: 901px) {
+  #touch-ui { display: none; }
+}
